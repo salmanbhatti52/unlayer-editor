@@ -1,0 +1,52 @@
+{
+  "name": "unlayer-svelte",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Lightweight Svelte wrapper around Unlayer Email Editor",
+  "keywords": [
+    "svelte",
+    "unlayer",
+    "email",
+    "editor",
+    "sdk",
+    "wysiwyg",
+    "marketing"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:ui": "vitest"
+  },
+  "exports": {
+    ".": {
+      "svelte": "./dist/UnlayerEditor.svelte.js",
+      "import": "./dist/UnlayerEditor.svelte.js",
+      "types": "./dist/types.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "peerDependencies": {
+    "svelte": "^4.2.0 || ^5.0.0"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-static": "^0.0.17",
+    "@sveltejs/kit": "^0.0.30",
+    "@sveltejs/vite-plugin-svelte": "^5.1.1",
+    "@testing-library/svelte": "^5.2.0",
+    "@testing-library/user-event": "^14.5.2",
+    "@tsconfig/svelte": "^5.0.4",
+    "@types/node": "^20.19.11",
+    "jsdom": "^24.0.0",
+    "svelte": "^5.38.1",
+    "svelte-check": "^4.3.1",
+    "typescript": "^5.9.2",
+    "vite": "^6.3.5",
+    "vitest": "^3.2.4"
+  }
+}
